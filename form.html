@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+     <title>Payment Form</title>
+    <style>
+        /* Form container */
+form {
+    width: 100%;
+    padding: 30px;
+    background-color: rgba(214, 238, 238, 0.884);
+    border: 2px solid rgb(19, 4, 4);
+    margin: auto;
+    border-radius: 10px;
+    box-sizing: border-box;
+    color: rgb(26, 21, 21);
+    font-family: 'Times New Roman', Times, serif;
+    text-size-adjust: 18;
+}
+
+/* Body background */
+body {
+    background-color:white;
+    padding: 50px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+.clip-path{
+    clip-path: circle(21.9% at 50% 50%);
+   
+    display: block;
+    margin: 0%;
+    height: 200px;
+    width: 200px;
+   object-fit: cover;
+}
+
+/* Headings */
+h1, h2 {
+    text-align: center;
+    border-color: #999;
+    box-sizing: border-box;
+}
+
+/* Paragraphs inside form */
+p {
+    margin: 10px 0;
+}
+
+/* Input, textarea, select styling */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="password"],
+input[type="date"],
+input[type="number"],
+input[type="pincode"],
+textarea,
+select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #999;
+    box-sizing: border-box;
+}
+
+/* Submit button */
+input[type="submit"],
+button {
+    background-color: #0077cc;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+input[typr="radio"]
+{
+    border-radius: 5px;
+}
+/* Hover effect on submit */
+input[type="submit"]:hover {
+    background-color: #005fa3;
+}
+
+/* Paragraph hover */
+p:hover ,h1:hover h2 :hover{
+    background-color: #c4ffc3;
+    transition: 0.3s;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+    </style>
+</head>
+<body>
+    <img class="clip-path" src="Pictures/img1.jpg" alt="">
+    <form action="">
+        <div>
+    <h1> Payment Form</h1>
+    <h2>Contect Information</h2>
+    </div>
+    
+    <p>Name *: <input type="text" name="name" required placeholder="Ashfaq minhas "></p>
+    <fieldset>
+        <legend>Gender </legend>
+        <p>
+        Meal: <input type="radio" name=" gender" id="Meal">
+        Femeal: <input type="radio" name=" gender" id="Meal">
+    </p>
+    </fieldset>
+    <p>
+        Address: <textarea name="address" id="address" cols="100" rows="8" required placeholder="enter address "></textarea>
+    </p>
+    <p>
+        Email: <input type="email" name="email" id="email" required placeholder="abcd123@gmial.com">
+
+    </p>
+    <p>
+        PinCode: <input type="pincode" name="pincode" id="pincode" required placeholder="000000">
+    </p>
+    <h2> Payment Information</h2>
+    <p>Card Type:
+        <select name="card-type" id="card-type">
+        <option value="Paypal">Select the option....</option>
+        <option value="Paypal">PayPal</option>
+        <option value="mastercard">Master Card</option>
+        <option value="eseaypasa">EseayPasa</option>
+        <option value="binkaccount">BinkAccountSS</option>
+        </select>
+        
+    </p>
+    <p> 
+        Card Number: <input type="number" name="number" id="number"placeholder="123-456789-0">
+
+    </p>
+    <p>
+        Expiration Date: <input type="date" name="Expiration_date" id="Expiration_date">
+    </p>
+    <p>
+        CVV: <input type="password" name="password" id="password" required placeholder="CV000">
+    </p>
+    <label for="button">
+        <input type="submit" value="Pay Now">
+    </label>
+    
+    </form>
+    
+</body>
+</html>
